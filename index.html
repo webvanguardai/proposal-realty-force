@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposal — Realty Force Real Estate | Web Vanguard</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    background: #0A0A0A;
+    color: #E0E0E0;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  
+  header {
+    padding: 80px 0 60px;
+    text-align: center;
+    border-bottom: 1px solid #1A1A1A;
+  }
+  
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #D4956B;
+    border: 1px solid #D4956B;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+  }
+  
+  h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+  }
+  
+  h1 span { color: #D4956B; }
+  
+  header p {
+    font-size: 1rem;
+    color: #888;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  
+  section {
+    padding: 60px 0;
+    border-bottom: 1px solid #1A1A1A;
+  }
+  
+  h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #D4956B;
+    margin-bottom: 28px;
+  }
+  
+  .pain-point {
+    background: #111;
+    border-left: 3px solid #D4956B;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    border-radius: 0 8px 8px 0;
+  }
+  
+  .pain-point strong {
+    color: #FFF;
+    display: block;
+    margin-bottom: 4px;
+  }
+  
+  .pain-point p { color: #AAA; font-size: 0.92rem; }
+  
+  .demo-card {
+    background: linear-gradient(135deg, #1A1410, #111);
+    border: 1px solid #2A2018;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+  }
+  
+  .demo-card p { color: #AAA; margin-bottom: 20px; font-size: 0.95rem; }
+  
+  .btn {
+    display: inline-block;
+    background: #D4956B;
+    color: #0A0A0A;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+  }
+  
+  .btn:hover { background: #E0A87D; }
+  
+  .btn-outline {
+    background: transparent;
+    border: 1px solid #D4956B;
+    color: #D4956B;
+    margin-left: 12px;
+  }
+  
+  .btn-outline:hover { background: #D4956B; color: #0A0A0A; }
+  
+  .deliverables { list-style: none; }
+  
+  .deliverables li {
+    padding: 14px 0;
+    border-bottom: 1px solid #1A1A1A;
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 0.95rem;
+  }
+  
+  .deliverables li::before {
+    content: '✓';
+    color: #D4956B;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  @media (max-width: 600px) {
+    .pricing-grid { grid-template-columns: 1fr; }
+    h1 { font-size: 1.7rem; }
+    header { padding: 60px 0 40px; }
+  }
+  
+  .price-card {
+    background: #111;
+    border: 1px solid #1A1A1A;
+    border-radius: 12px;
+    padding: 32px;
+    text-align: center;
+  }
+  
+  .price-card.featured { border-color: #D4956B; }
+  
+  .price-card h3 {
+    color: #FFF;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  
+  .price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #D4956B;
+    margin-bottom: 4px;
+  }
+  
+  .price small {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: #888;
+  }
+  
+  .price-desc {
+    font-size: 0.85rem;
+    color: #888;
+    margin-top: 8px;
+  }
+  
+  .cta-section {
+    text-align: center;
+    padding: 80px 0;
+    border-bottom: none;
+  }
+  
+  .cta-section h2 { margin-bottom: 12px; }
+  .cta-section p { color: #888; margin-bottom: 28px; }
+  .cta-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+  
+  footer {
+    text-align: center;
+    padding: 40px 0;
+    color: #555;
+    font-size: 0.85rem;
+  }
+  
+  footer a { color: #D4956B; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="badge">Prepared for</div>
+    <h1>Realty Force <span>Real Estate</span></h1>
+    <p>A website proposal tailored to your boutique brokerage — by Web Vanguard</p>
+  </header>
+
+  <section>
+    <h2>What We Noticed</h2>
+    
+    <div class="pain-point">
+      <strong>Contact page returns a 404 error</strong>
+      <p>Your /contact and /contact-us pages show "Page Not Found." Potential buyers and sellers hitting a dead end instead of reaching your team — that's leads walking away.</p>
+    </div>
+    
+    <div class="pain-point">
+      <strong>Properties page is broken</strong>
+      <p>Visiting /properties also returns a 404. Visitors can't browse your listings on your own site — they'd have to find you on Property Finder or Bayut instead, where you compete with every other agency.</p>
+    </div>
+    
+    <div class="pain-point">
+      <strong>No WhatsApp integration or instant contact</strong>
+      <p>In Dubai's real estate market, buyers expect to tap and chat. Your site has no WhatsApp button, no click-to-call, and no quick enquiry form on the homepage. Every second of friction costs you enquiries.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What We Built</h2>
+    <div class="demo-card">
+      <p>We've already built a luxury real estate platform with property listings, WhatsApp integration, lead capture, and mobile-first design — exactly what Realty Force needs.</p>
+      <a href="https://apex-properties.vercel.app" target="_blank" class="btn">View Live Demo →</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>What's Included</h2>
+    <ul class="deliverables">
+      <li>Custom design matching Realty Force's luxury boutique brand</li>
+      <li>Property listings with search, filters & detail pages</li>
+      <li>WhatsApp button + click-to-call on every page</li>
+      <li>Lead capture forms that actually work</li>
+      <li>Mobile-first responsive design</li>
+      <li>SEO setup — meta tags, schema markup, speed optimization</li>
+      <li>Google Analytics & conversion tracking</li>
+      <li>Admin panel for managing listings</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Investment</h2>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Launch</h3>
+        <div class="price">3,000 <small>AED</small></div>
+        <p class="price-desc">Custom website with property listings, WhatsApp integration & lead capture. Everything you need to go live.</p>
+      </div>
+      <div class="price-card featured">
+        <h3>Growth</h3>
+        <div class="price">4,500 <small>AED</small></div>
+        <p class="price-desc">Everything in Launch + SEO optimization, blog setup, CRM integration & ongoing monthly support.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>Let's Talk</h2>
+    <p>Ready to fix your online presence? Reach out — no pressure, just a conversation.</p>
+    <div class="cta-buttons">
+      <a href="https://wa.me/971585324519?text=Hi%20Javi%2C%20I%20saw%20the%20proposal%20for%20Realty%20Force.%20Let's%20talk." class="btn">WhatsApp Us →</a>
+      <a href="mailto:hello@webvanguard.co?subject=Realty%20Force%20-%20Website%20Proposal" class="btn btn-outline">Email Us</a>
+    </div>
+  </section>
+
+  <footer>
+    <p><a href="https://webvanguard.co" target="_blank">Web Vanguard</a> · Dubai · hello@webvanguard.co</p>
+  </footer>
+</div>
+
+</body>
+</html>
